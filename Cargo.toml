@@ -1,0 +1,9 @@
+[package]
+name = "r-arr2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ndarray = { version = "0.17.2", features = ["rayon"] }
+rayon = "1.11.0"
+wide = "1.2.0"
